@@ -1,2 +1,3 @@
 # random-activity-generator
-it's a blog site
+it generates random activity
+
